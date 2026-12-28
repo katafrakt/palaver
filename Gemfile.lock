@@ -32,12 +32,12 @@ GEM
     dry-auto_inject (1.2.1)
       dry-core (~> 1.1)
       zeitwerk (~> 2.6)
-    dry-cli (2.0.0.rc1)
+    dry-cli (2.0.0)
     dry-events (1.1.0)
       concurrent-ruby (~> 1.0)
       dry-core (~> 1.1)
     dry-files (1.2.0)
-    dry-logger (1.3.1)
+    dry-logger (1.4.0)
       logger
     dry-monitor (1.0.1)
       dry-configurable (~> 1.0, < 2)
@@ -48,7 +48,7 @@ GEM
       dry-types (~> 1.8, >= 1.8.2)
       ice_nine (~> 0.11)
       zeitwerk (~> 2.6)
-    dry-system (1.3.0)
+    dry-system (1.3.1)
       dry-auto_inject (~> 1.1)
       dry-configurable (~> 1.3)
       dry-core (~> 1.1)
@@ -87,12 +87,12 @@ GEM
       guard (~> 2.14)
       guard-compat (~> 1.2)
       puma (>= 4.0, < 9)
-    hanami-reloader (3.1.0.rc1)
-      hanami-cli (~> 3.1.0.rc)
-      rack (>= 3.0)
+    hanami-reloader (3.1.0)
+      hanami-cli (~> 3.1.0)
+      rack (>= 2.2.16)
       zeitwerk (~> 2.6)
-    hanami-rspec (3.1.0.rc1)
-      hanami-cli (~> 3.1.0.rc)
+    hanami-rspec (3.1.0)
+      hanami-cli (~> 3.1.0)
       rake (~> 13.0)
       rspec (~> 3.12)
       zeitwerk (~> 2.6)
@@ -142,6 +142,7 @@ GEM
     notiffany (0.1.3)
       nenv (~> 0.1)
       shellany (~> 0.0)
+    ostruct (0.6.3)
     parallel (2.3.0)
     parser (3.3.13.0)
       ast (~> 2.4.1)
@@ -358,59 +359,60 @@ GEM
 GEM
   remote: https://gem.coop/@hanami/
   specs:
-    hanami (3.1.0.rc1.1)
+    hanami (3.1.0)
       bundler (>= 2.0)
       dry-configurable (~> 1.0, >= 1.2.0, < 2)
       dry-core (~> 1.0, < 2)
       dry-inflector (~> 1.0, >= 1.1.0, < 2)
-      dry-logger (~> 1.3, < 2)
+      dry-logger (~> 1.4)
       dry-monitor (~> 1.0, >= 1.0.1, < 2)
-      dry-system (~> 1.3)
-      hanami-cli (~> 3.1.0.rc)
-      hanami-utils (~> 3.1.0.rc)
+      dry-system (~> 1.3, >= 1.3.1)
+      hanami-cli (~> 3.1.0)
+      hanami-utils (~> 3.1.0)
       json (>= 2.7.2)
       rack-session
       zeitwerk (~> 2.6)
-    hanami-action (3.1.0.rc1)
+    hanami-action (3.1.0)
       dry-configurable (~> 1.4)
       dry-core (~> 1.0)
-      hanami-utils (~> 3.1.0.rc)
+      hanami-utils (~> 3.1.0)
       rack (>= 2.2.16)
       zeitwerk (~> 2.6)
-    hanami-assets (3.1.0.rc1)
+    hanami-assets (3.1.0)
       zeitwerk (~> 2.6)
-    hanami-cli (3.1.0.rc1)
+    hanami-cli (3.1.0)
       bundler (>= 2.1)
-      dry-cli (>= 2.0.0.rc1, < 3)
+      dry-cli (~> 2.0)
       dry-files (~> 1.2)
       dry-inflector (~> 1.0)
       irb
+      ostruct
       rackup
       rake (~> 13.0)
       zeitwerk (~> 2.6)
-    hanami-db (3.1.0.rc1)
+    hanami-db (3.1.0)
       rom (~> 5.4, >= 5.4.1)
       rom-sql (~> 3.8)
       zeitwerk (~> 2.6)
-    hanami-mailer (3.1.0.rc1)
+    hanami-mailer (3.1.0)
       dry-configurable (~> 1.0)
-      mail (~> 2.7)
+      mail (~> 2.9)
       zeitwerk
-    hanami-router (3.1.0.rc1)
+    hanami-router (3.1.0)
       csv (~> 3.3)
       mustermann (~> 3.1)
       rack (>= 2.2.16)
-    hanami-utils (3.1.0.rc1)
+    hanami-utils (3.1.0)
       bigdecimal (>= 3.1)
       concurrent-ruby (~> 1.0)
       dry-core (~> 1.0, < 2)
       dry-transformer (~> 1.0, < 2)
-    hanami-view (3.1.0.rc1)
+    hanami-view (3.1.0)
       dry-configurable (~> 1.4)
       dry-core (~> 1.0)
       dry-inflector (~> 1.0, < 2)
       temple (~> 0.10.0, >= 0.10.2)
-      tilt (~> 2.3)
+      tilt (~> 2.6)
       zeitwerk (~> 2.6)
 
 PLATFORMS
@@ -435,17 +437,17 @@ DEPENDENCIES
   dry-validation (~> 1.11)!
   faker
   guard-puma
-  hanami (~> 3.1.0.rc1)!
-  hanami-action (~> 3.1.0.rc1)!
-  hanami-assets (~> 3.1.0.rc1)!
-  hanami-cli (~> 3.1.0.rc1)!
-  hanami-db (~> 3.1.0.rc1)!
-  hanami-mailer (~> 3.1.0.rc1)!
-  hanami-reloader (= 3.1.0.rc1)
-  hanami-router (~> 3.1.0.rc1)!
-  hanami-rspec (= 3.1.0.rc1)
-  hanami-utils (~> 3.1.0.rc1)!
-  hanami-view (~> 3.1.0.rc1)!
+  hanami (~> 3.1.0)!
+  hanami-action (~> 3.1.0)!
+  hanami-assets (~> 3.1.0)!
+  hanami-cli (~> 3.1.0)!
+  hanami-db (~> 3.1.0)!
+  hanami-mailer (~> 3.1.0)!
+  hanami-reloader (~> 3.1.0)
+  hanami-router (~> 3.1.0)!
+  hanami-rspec (~> 3.1.0)
+  hanami-utils (~> 3.1.0)!
+  hanami-view (~> 3.1.0)!
   hashids
   marcel (~> 1.1.0)
   nokolexbor
@@ -480,21 +482,21 @@ CHECKSUMS
   dotenv (2.8.1) sha256=c5944793349ae03c432e1780a2ca929d60b88c7d14d52d630db0508c3a8a17d8
   down (5.6.2) sha256=594c9f2e1749a4fecb94f32c73152c6fee8156b452f873b78eafdef802e926e5
   dry-auto_inject (1.2.1) sha256=dedddc8a13fcdf320def7d6741ce7d6da48d749c6d43175ef0072c0be2ba47c8
-  dry-cli (2.0.0.rc1) sha256=3131327b6b7617f4f317b79d44ed9da243d3f4323231ca2b47666892cb9c91e4
+  dry-cli (2.0.0) sha256=472fef1e0aa0a7051e4ade0ae6011db365efc5009f44f237337eb904f764d8d9
   dry-configurable (1.4.0) sha256=e35d1b5f3c081753ef361f564919db79000f32cfa6f20ee3a3ba5921b41b73ce
   dry-core (1.2.0) sha256=0cc5a7da88df397f153947eeeae42e876e999c1e30900f3c536fb173854e96a1
   dry-events (1.1.0) sha256=53f13960daf02cc06c2ea6cdf3209e29b0dd400f8977a8020834a68c044a78de
   dry-files (1.2.0) sha256=3cc17a445337498e4e6e24ef7ec2c637575a3971fb3ff7c609b51b25a9704948
   dry-inflector (1.3.1) sha256=7fb0c2bb04f67638f25c52e7ba39ab435d922a3a5c3cd196120f63accb682dcc
   dry-initializer (3.2.0) sha256=37d59798f912dc0a1efe14a4db4a9306989007b302dcd5f25d0a2a20c166c4e3
-  dry-logger (1.3.1) sha256=0e1592ee517ab7561e49767758f7b7265cf715194d055e8c4749b39753b34c23
+  dry-logger (1.4.0) sha256=aaee9045e19b7ebb0177e97e7a342dcad2353dfe3716df7e0c8952b670a0268c
   dry-logic (1.6.0) sha256=da6fedbc0f90fc41f9b0cc7e6f05f5d529d1efaef6c8dcc8e0733f685745cea2
   dry-monads (1.11.0) sha256=ffc188512bf90c8ace135a1171a6791e561d5e3a1de6195ce5f9bc190c81e31b
   dry-monitor (1.0.1) sha256=4ac8ed1f85b14bfde1aa0bce9496d7d2fc699c5a4a1131010c8014d5f9e7a309
   dry-operation (1.1.0) sha256=db4227ac0c9313c0c84eda4e26539dcc1e1aae9effdf9e60a397ab2a90a01b92
   dry-schema (1.16.0) sha256=cd3aaeabc0f1af66ec82a29096d4c4fb92a0a58b9dae29a22b1bbceb78985727
   dry-struct (1.8.1) sha256=033868594c45241540172bf1ebbc8bb76b72b4f0717072325deba38ac13e80f1
-  dry-system (1.3.0) sha256=80fac57638fbb5ab189a8074a40599dfea2d706b68427566248c6d933ec39a56
+  dry-system (1.3.1) sha256=5fdf560a03dd7c5489e76ef4a0be8903066331fd8d41774624b71a08e6ea01b6
   dry-transformer (1.1.0) sha256=87bfe22a708aa69f3e6e76a6119aba0b42999f154e4fe7c261d4673720534da3
   dry-types (1.9.1) sha256=baebeecdb9f8395d6c9d227b62011279440943e3ef2468fe8ccc1ba11467f178
   dry-validation (1.11.1) sha256=70900bb5a2d911c8aab566d3e360c6bff389b8bf92ea8e04885ce51c41ff8085
@@ -513,17 +515,17 @@ CHECKSUMS
   guard (2.20.2) sha256=2d0574d35619669f2f71739a0313290810b9cf66b2263f5d97e815fcce598d4d
   guard-compat (1.2.1) sha256=3ad21ab0070107f92edfd82610b5cdc2fb8e368851e72362ada9703443d646fe
   guard-puma (0.10.0) sha256=15d9e5621113b6fdf0f605677615d51038520640cd70e242d9e14d565ade5c31
-  hanami (3.1.0.rc1.1) sha256=3066a775f1ec9087d807c87f287f60b5a74b5a63a7efc15cfa06ad0599a5ba9e
-  hanami-action (3.1.0.rc1) sha256=bade4349dc918ed69fd6a2251a8cdfd46df9e503254327060a6ddc7c1dd4181c
-  hanami-assets (3.1.0.rc1) sha256=4252c3938b8da537d4ffadad772617321ec47edce58a6785aff9b9f791dd2399
-  hanami-cli (3.1.0.rc1) sha256=d1c140941217ff171bac47d8330ce558bc2eb6fb461ba7ddb8afbf39438ed904
-  hanami-db (3.1.0.rc1) sha256=ed38a0ea130377b145960f22c5340cb33e121bc9cdbde33af89460bd83fd9810
-  hanami-mailer (3.1.0.rc1) sha256=fa6a0e310343015b66003f3e73f0a991a9b01aef7e7958bc9978e63ce9646ab6
-  hanami-reloader (3.1.0.rc1) sha256=80e8f8643b28f1959d1cedfdbdfe6b84b5927805dd881511553f1f6d49503913
-  hanami-router (3.1.0.rc1) sha256=78635b3ac5571bf3832b5161bef2c51464fc3163f969187e76e0098d9dddd3ff
-  hanami-rspec (3.1.0.rc1) sha256=8d09907223359abb83a15f3a12733d5d2b5adb4f91fc1c86cae81c302c025ad8
-  hanami-utils (3.1.0.rc1) sha256=04a68623cd9ca54241676441ca2ccdfffda27ee63f3be26977e5989679e533c2
-  hanami-view (3.1.0.rc1) sha256=95739a4d5b9d909999d4550887146399293fd0b1508e87c048ae32f761f376a5
+  hanami (3.1.0) sha256=3c7999c77bcf48c195ad04fc69b77d0e8b758f2ac8c97ac0b816acacc2cc3f22
+  hanami-action (3.1.0) sha256=59fc0dfd8fd4b6557875af155f1cfdcddcd958a85c146994b0cc945d4435d21f
+  hanami-assets (3.1.0) sha256=ce22121b3af73ee01bfabcbc68c870c53017be78bd7b3ce6ce40ec6f77ca3270
+  hanami-cli (3.1.0) sha256=cb0b940d7142546dee25c3d24e1824f27a260f668e48f25e5ae0f6520094597e
+  hanami-db (3.1.0) sha256=f0db32829beba8ba5437b65af1f68e89d582f6a07382397c9a24c8a2e9056ee2
+  hanami-mailer (3.1.0) sha256=ac48ac301745a4c78f680067b7fa5092becd07b458efda48822c8f8ff8ed41b3
+  hanami-reloader (3.1.0) sha256=f1d4db6ff229b2bb350aabe1d1e8ea4ba4520fe12a0aece7af1b20d4326c54e6
+  hanami-router (3.1.0) sha256=68d587aefe8933247cd8e9538017aaecb416f6e51e6099e8e15f88c3bbc9dbc8
+  hanami-rspec (3.1.0) sha256=5ca6d4cb1034a0ab351a91a839c209aff0838c58f74c2982e316774cd8d9fddb
+  hanami-utils (3.1.0) sha256=18a1606e5a1bfa507a89561b5ef06e2c1f894d4da6ccec1177d1d05fc27a1815
+  hanami-view (3.1.0) sha256=7a1a0868553c1f01c35ab0805ae1ca353a4232b7876b59411d4e2a8afac597db
   hashids (1.0.6) sha256=a344c05f249417492bf48451a93770558834ff7a445e1b64ef112954a0293019
   i18n (1.15.2) sha256=00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5
   ice_nine (0.11.2) sha256=5d506a7d2723d5592dc121b9928e4931742730131f22a1a37649df1c1e2e63db
@@ -550,6 +552,7 @@ CHECKSUMS
   nokolexbor (0.8.0-aarch64-linux) sha256=6c514beeed469f0cf6aec92829f98ae7a17aacb977917ee12f76de1c19fd66fc
   nokolexbor (0.8.0-arm64-darwin) sha256=bf450ff93f8564325f70988c23bca7ddd2d68b1e34543ed2c7806b994a6ab6d5
   notiffany (0.1.3) sha256=d37669605b7f8dcb04e004e6373e2a780b98c776f8eb503ac9578557d7808738
+  ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
   parallel (2.3.0) sha256=f75a3e904101ce6a1ccb6b8dc800cbafd42166d83330192438dcf29395167a6f
   parser (3.3.13.0) sha256=e02f9b63c2fe05b0c68f692ba4df89b3cb113b663964f75d988fbebfd6c3deca
   pg (1.7.0) sha256=f7b536501284e883d4c9ef86dbde0313063e4aaafc23575b0017b0d572a26afb
